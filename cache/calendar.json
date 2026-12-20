@@ -1,47 +1,5 @@
 [
  {
-  "date": "2025-12-14",
-  "weekday": 0,
-  "count": 1,
-  "level": 1
- },
- {
-  "date": "2025-12-15",
-  "weekday": 1,
-  "count": 5,
-  "level": 1
- },
- {
-  "date": "2025-12-16",
-  "weekday": 2,
-  "count": 14,
-  "level": 1
- },
- {
-  "date": "2025-12-17",
-  "weekday": 3,
-  "count": 9,
-  "level": 1
- },
- {
-  "date": "2025-12-18",
-  "weekday": 4,
-  "count": 6,
-  "level": 1
- },
- {
-  "date": "2025-12-19",
-  "weekday": 5,
-  "count": 0,
-  "level": 0
- },
- {
-  "date": "2025-12-20",
-  "weekday": 6,
-  "count": 1,
-  "level": 1
- },
- {
   "date": "2025-12-21",
   "weekday": 0,
   "count": 2,
@@ -2222,6 +2180,12 @@
  {
   "date": "2026-12-19",
   "weekday": 6,
+  "count": 0,
+  "level": 0
+ },
+ {
+  "date": "2026-12-20",
+  "weekday": 0,
   "count": 0,
   "level": 0
  }
