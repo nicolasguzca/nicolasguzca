@@ -2162,7 +2162,7 @@
  {
   "date": "2026-12-16",
   "weekday": 3,
-  "count": 155,
+  "count": 154,
   "level": 4
  },
  {
@@ -2198,13 +2198,19 @@
  {
   "date": "2026-12-22",
   "weekday": 2,
-  "count": 51,
+  "count": 50,
   "level": 2
  },
  {
   "date": "2026-12-23",
   "weekday": 3,
-  "count": 1,
+  "count": 27,
   "level": 1
+ },
+ {
+  "date": "2026-12-24",
+  "weekday": 4,
+  "count": 0,
+  "level": 0
  }
 ]
