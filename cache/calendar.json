@@ -2186,6 +2186,12 @@
  {
   "date": "2026-12-27",
   "weekday": 0,
+  "count": 47,
+  "level": 2
+ },
+ {
+  "date": "2026-12-28",
+  "weekday": 1,
   "count": 5,
   "level": 1
  }
