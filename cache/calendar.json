@@ -2204,7 +2204,13 @@
  {
   "date": "2026-12-30",
   "weekday": 3,
-  "count": 35,
-  "level": 1
+  "count": 56,
+  "level": 2
+ },
+ {
+  "date": "2026-12-31",
+  "weekday": 4,
+  "count": 0,
+  "level": 0
  }
 ]
